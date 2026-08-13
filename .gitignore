@@ -1,0 +1,54 @@
+# ============================================================
+# MODEL WEIGHTS  (large binary files -- never commit)
+# ============================================================
+Florence-2-base/
+Florance/
+phi_2/
+qwen2.5-vl-3b-instruct/
+
+# ============================================================
+# PYTHON ENVIRONMENT
+# ============================================================
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# ============================================================
+# TEST / COVERAGE CACHES
+# ============================================================
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+coverage.xml
+
+# ============================================================
+# DATA  (keep images, ignore large zips and dataset caches)
+# ============================================================
+data/images.zip
+data/textvqa/
+data/kb_cache/
+data/annotations/
+
+# ============================================================
+# RESULTS  (generated JSON outputs -- large, reproducible)
+# ============================================================
+# Comment this out if you want results tracked in git
+results/*.json
+
+# ============================================================
+# macOS
+# ============================================================
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
